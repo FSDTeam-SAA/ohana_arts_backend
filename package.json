@@ -4,9 +4,9 @@
   "main": "dist/server.js",
   "type": "commonjs",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsup src/server.ts --format esm --clean",
-    "start": "node dist/server.mjs"
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsup src/server.ts --format esm --clean",
+    "start": "node init && node dist/server.mjs"
   },
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.2",
